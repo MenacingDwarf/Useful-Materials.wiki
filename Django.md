@@ -7,6 +7,7 @@
 <li> <a href="https://djbook.ru/examples/77/">https://djbook.ru/examples/77/</a>
 
 <i> Гайд по связи Django проекта с базой данных PostgreSQL 
+
 Спойлер: это очень изи</i>
 
 </li>
