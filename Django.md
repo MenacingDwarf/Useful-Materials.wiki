@@ -11,7 +11,7 @@
 Спойлер: это очень изи</i>
 
 </li>
-<li> <a href="https://developer.mozilla.org/ru/docs/Learn/Server-side/Django/%D0%A0%D0%B0%D0%B7%D0%B2%D0%BE%D1%80%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5>https://developer.mozilla.org/ru/docs/Learn/Server-side/Django/Разворачивание></a>
+<li> <a href="https://developer.mozilla.org/ru/docs/Learn/Server-side/Django/Разворачивание>https://developer.mozilla.org/ru/docs/Learn/Server-side/Django/Разворачивание></a>
 
 <i>Деплоим django приложение на heroku</i>
 
